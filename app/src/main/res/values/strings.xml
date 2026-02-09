@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Post Creator + Viewer</string>
+    <string name="title_hint">Title</string>
+    <string name="body_hint">Body</string>
+    <string name="user_id_hint">User ID</string>
+    <string name="submit_post">Submit Post</string>
+    <string name="view_all_posts">View All Posts</string>
+    <string name="success">Success</string>
+    <string name="error">Error</string>
+    <string name="post_detail">Post Detail</string>
+    <string name="close">Close</string>
+</resources>
